@@ -1,3 +1,10 @@
+> [!NOTE]
+> **Historical Project — No Longer Maintained (Archiving)**
+>
+> **IO Reader** (`io-reader`) is a historical Node.js news-reader proxy and multi-device framework from 2011–2012 (targeting Node v0.4.x and early feed/API proxies such as Guardian, NPR, and Google Feed API). It is no longer actively maintained and is being archived for historical reference only.
+
+---
+
 io-reader server
 ================
 
